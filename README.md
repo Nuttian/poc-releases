@@ -11,9 +11,9 @@ images for QEMU. The packages themselves come from
 
 ## Releases
 
-The current release is **poc-15.1**. Each binary interface (ABI) of the
+The current release is **poc-16**. Each binary interface (ABI) of the
 kernel and the C library has its own archive tree on archive.nuttian.org, so a
-system never mixes two; poc-15.1 uses `poc-15`. A newer release of the same ABI
+system never mixes two; poc-16 uses `poc-16`. A newer release of the same ABI
 (a point release) replaces the packages of its tree. We keep only the current
 release: when a new ABI comes out, the older images and their archive tree are
 deleted, so an older image can no longer install packages: download the new
@@ -51,7 +51,7 @@ work the same way, but we have not tested them yet: please tell us.
 
    ```sh
    ARCH=arm64     # or amd64, riscv64
-   curl -LO https://archive.nuttian.org/releases/poc-15.1/nuttian-nxsid-$ARCH.tar.xz
+   curl -LO https://archive.nuttian.org/releases/poc-16/nuttian-nxsid-$ARCH.tar.xz
    tar xf nuttian-nxsid-$ARCH.tar.xz
    cd nuttian-nxsid-$ARCH
    ./run.sh
@@ -96,7 +96,7 @@ work the same way, but we have not tested them yet: please tell us.
 ## Source code
 
 Every binary package in the images and in the archive comes from a source
-package in the same archive: <https://archive.nuttian.org/poc-15/index.html>
+package in the same archive: <https://archive.nuttian.org/poc-16/index.html>
 lists them all, with their files. Each package's sheet on
 <https://packages.nuttian.org/> links its source files and lists what Nuttian
 changes for NuttX, and why.
